@@ -1,17 +1,14 @@
 ---
-
 title: "Building an AWS Builder Center Automation Agent"
 description: "A practical investigation into browser automation, Firefox, Selenium, Playwright, and AWS Builder Center."
-date: 2026-11-26
+pubDate: 2026-11-26T00:00:00.000Z
 tags:
-
-- AWS
-- Automation
-- Python
-- Playwright
-- Selenium
-- Firefox
-
+  - AWS
+  - Automation
+  - Python
+  - Playwright
+  - Selenium
+  - Firefox	
 ---
 
 # Building an AWS Builder Center Automation Agent
@@ -42,16 +39,16 @@ Additional functionality includes reading the first three articles and analysing
 
 ## Technology Stack
 
-| Component            | Technology                 |
-| -------------------- | -------------------------- |
-| Programming language | Python                     |
-| Browser automation   | Playwright / Selenium      |
-| Browser              | Mozilla Firefox / Chromium |
-| Local AI             | Ollama                     |
-| Language model       | Qwen 2.5 3B                |
-| Scheduling           | systemd timer (planned)    |
-| Data storage         | JSON                       |
-| Operating system     | Fedora Linux               |
+|Component             |    Technology                 |
+| -------------------- |    -------------------------- |
+| Programming language |    Python                     |
+| Browser automation   |    Playwright / Selenium      |
+| Browser              |    Mozilla Firefox / Chromium |
+| Local AI             |    Ollama                     |
+| Language model       |    Qwen 2.5 3B                |
+| Scheduling           |    systemd timer (planned)    |
+| Data storage         |    JSON                       |
+| Operating system     |    Fedora Linux               |
 
 ## Development Progress
 
